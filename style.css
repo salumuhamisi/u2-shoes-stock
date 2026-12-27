@@ -1,0 +1,41 @@
+/* U2 Shoes Stock - Main Styles */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F2E9DC;
+    color: #65452F;
+}
+
+header {
+    background-color: #65452F;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #65452F;
+}
+
+footer {
+    background-color: #65452F;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
