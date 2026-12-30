@@ -107,12 +107,12 @@ footer {
 }
 
 .product-image {
-    width: 100%;
-    max-width: 260px;
+    width: 90%;
+    max-width: 170px;
     height: auto;
-    border-radius: 12px;
+    border-radius: 10px;
     object-fit: cover;
     display: block;
-    margin: 20px auto;
+    margin: 10px auto;
 }
 
