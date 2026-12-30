@@ -100,3 +100,19 @@ footer {
     }
 }
 
+/* Featured Product Image */
+
+.featured-product {
+    text-align: center;
+}
+
+.product-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+}
+
